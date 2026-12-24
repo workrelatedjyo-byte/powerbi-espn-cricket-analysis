@@ -53,8 +53,22 @@ Interactive slicers and card visuals support exploration across the report pages
 - Sports data analysis
 - Data visualization
 
+## Dashboard Preview
+
+### Batting Analysis
+![Batting Dashboard](batting_analysis.png)
+
+### Bowling Analysis
+![Bowling Dashboard](bowling_analysis.png)
+
+### Fielding Analysis
+![Fielding Dashboard](fielding_analysis.png)
+
 ## Project Files
-The Power BI report file and dashboard screenshots will be included in this repository.
+- `batting_analysis.png`
+- `bowling_analysis.png`
+- `fielding_analysis.png`
+- Power BI report file (.pbix) — to be added.
 
 ## Author
 Chennupati Jyothi
