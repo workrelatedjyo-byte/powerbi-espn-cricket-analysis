@@ -65,10 +65,11 @@ Interactive slicers and card visuals support exploration across the report pages
 ![Fielding Dashboard](fielding_analysis.png)
 
 ## Project Files
-- `batting_analysis.png`
-- `bowling_analysis.png`
-- `fielding_analysis.png`
-- Power BI report file (.pbix) — to be added.
+
+- [Download Power BI Report](pbi_cricket.pbix)
+- Batting dashboard screenshot
+- Bowling dashboard screenshot
+- Fielding dashboard screenshot
 
 ## Author
 Chennupati Jyothi
